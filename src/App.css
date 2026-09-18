@@ -1,53 +1,38 @@
-.app {
-  max-width: 400px;
-  margin: 40px auto;
-  font-family: sans-serif;
-}
-
-.input-row {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 16px;
-}
-
-.input-row input {
-  flex: 1;
-  padding: 8px;
-  font-size: 16px;
-}
-
-.input-row button {
-  padding: 8px 16px;
-  cursor: pointer;
-}
-
-.input-row button:disabled {
-  cursor: not-allowed;
-  opacity: 0.5;
-}
-
-ul {
-  list-style: none;
-  padding: 0;
-}
-
 li {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 8px;
-  border-bottom: 1px solid #ddd;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
 }
 
-.delete-btn {
+.todo-main {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.todo-main span {
+  flex: 1;
+}
+
+.completed .todo-main span {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.star-btn {
   background: none;
   border: none;
-  color: #c00;
   cursor: pointer;
-  font-size: 14px;
+  font-size: 16px;
+  color: #ccc;
 }
 
-.empty-state {
-  color: #888;
-  font-style: italic;
+.star-btn.active {
+  color: #e6b800;
+}
+
+.reminder-input {
+  font-size: 13px;
+  padding: 4px;
+  align-self: flex-start;
 }
